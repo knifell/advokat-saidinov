@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Нуртилек Сайдинов, адвокат в Оше</title>
-<meta name="description" content="Адвокат в Оше, 13 лет стажа. Уголовные, гражданские и административные дела. Консультация через WhatsApp.">
+<meta name="description" content="Адвокат в Оше, 13 лет стажа. Уголовные, гражданские, семейные и административные дела. Консультация через WhatsApp.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#e4e3e3">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Нуртилек Сайдинов, адвокат в Оше">
-<meta property="og:description" content="13 лет стажа. Уголовные, гражданские и административные дела">
+<meta property="og:description" content="13 лет стажа. Уголовные, гражданские, семейные и административные дела">
 <meta property="og:image" content="https://knifell.github.io/advokat-saidinov/img/og2.jpg">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='3' y='4' width='26' height='7' rx='1.500' fill='%23c4202c'/><rect x='5' y='12.500' width='24' height='7' rx='1.500' fill='%23941522'/><rect x='2' y='21' width='26' height='7' rx='1.500' fill='%23ad1a27'/></svg>">
 <link rel="preload" as="image" href="img/kabinet.jpg" fetchpriority="high">
@@ -44,9 +44,10 @@ header{display:flex;justify-content:space-between;align-items:center;padding:8px
 /* стопка кодексов: продолжает книги со стола на фото */
 .stack{position:relative;margin-top:-30px;padding:0 10px}
 .book{position:relative}
-.book:nth-child(1){--c:#c4202c;--d:#a31824;padding:0 14px 0 4px;z-index:3}
-.book:nth-child(2){--c:#971623;--d:#7b101b;padding:0 2px 0 12px;z-index:2}
-.book:nth-child(3){--c:#b01b28;--d:#8f141f;padding:0 9px 0 0;z-index:1}
+.book:nth-child(1){--c:#c4202c;--d:#a31824;padding:0 14px 0 4px;z-index:4}
+.book:nth-child(2){--c:#971623;--d:#7b101b;padding:0 2px 0 12px;z-index:3}
+.book:nth-child(3){--c:#b01b28;--d:#8f141f;padding:0 9px 0 0;z-index:2}
+.book:nth-child(4){--c:#8c1420;--d:#720e18;padding:0 3px 0 7px;z-index:1}
 .spine{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:76px;padding:2px 30px 0 31px;color:#fff;font-size:min(8.2vw,36px);line-height:1;text-align:left;border-radius:5px 3px 3px 5px;
  background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 13%,rgba(0,0,0,0) 74%,rgba(0,0,0,.3)),linear-gradient(90deg,var(--d) 0 15px,rgba(0,0,0,.34) 15px 17px,var(--c) 17px calc(100% - 17px),rgba(0,0,0,.34) calc(100% - 17px) calc(100% - 15px),var(--d) calc(100% - 15px));
  box-shadow:0 9px 11px -6px rgba(25,10,12,.6);transition:transform .3s cubic-bezier(.2,.8,.3,1)}
@@ -75,7 +76,7 @@ section.s{padding:92px 20px 0}
 .way b{display:block;font-weight:600;font-size:21px;line-height:1.2;margin-bottom:4px}
 .who{margin-top:92px}
 .who figure{height:118vw;max-height:760px;overflow:hidden}
-.who figure img{height:100%;object-fit:cover;object-position:42% 50%}
+.who figure img{height:100%;object-fit:cover;object-position:50% 30%}
 .txt{padding:34px 20px 0}
 .txt>p{margin-top:16px;font-size:19px;max-width:31em}
 dl{margin-top:26px}
@@ -95,7 +96,7 @@ footer small{display:block;margin-top:40px;font-size:15px;color:#ffdcdc}
 
 @media (prefers-reduced-motion:no-preference){
  .book{animation:lay .5s cubic-bezier(.3,1.25,.5,1) both}
- .book:nth-child(3){animation-delay:.15s}.book:nth-child(2){animation-delay:.32s}.book:nth-child(1){animation-delay:.49s}
+ .book:nth-child(3){animation-delay:.15s}.book:nth-child(2){animation-delay:.3s}.book:nth-child(1){animation-delay:.45s}
  @keyframes lay{from{opacity:0;transform:translateY(-46px)}40%{opacity:1}}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
@@ -112,7 +113,7 @@ footer small{display:block;margin-top:40px;font-size:15px;color:#ffdcdc}
  .page{padding:30px 40px 34px}
  section.s{display:grid;grid-template-columns:1fr 1fr;gap:60px;padding:130px 48px 0;max-width:1300px;margin:0 auto}
  .way{margin:6px 0 0}
- .who{display:grid;grid-template-columns:43vw 1fr;margin-top:130px;align-items:center}
+ .who{display:grid;grid-template-columns:43vw minmax(0,1fr);margin-top:130px;align-items:center}
  .who figure{height:min(56vw,820px);max-height:none}
  .txt{padding:0 48px 0 72px}
  dl div{display:grid;grid-template-columns:130px 1fr;align-items:baseline}
@@ -141,7 +142,7 @@ footer small{display:block;margin-top:40px;font-size:15px;color:#ffdcdc}
     <li><b data-i="s3">Адвокат ведёт дело</b><span class="soft" data-i="s3p">Условия и оплату обсуждаете заранее, до начала работы.</span></li>
   </ol></section>
 
-<div class="who"><figure><img src="img/kabinet2.jpg" width="730" height="860" loading="lazy" alt="Нуртилек Сайдинов"></figure>
+<div class="who"><figure><img src="img/portret.jpg" width="853" height="1280" loading="lazy" alt="Нуртилек Сайдинов"></figure>
   <div class="txt"><h2 data-i="ab">Ваш разговор останется между вами</h2>
     <p data-i="abp">Адвокат обязан хранить в тайне всё, что вы ему расскажете.</p>
     <dl><div><dt data-i="f1">Адвокат</dt><dd>Сайдинов Нуртилек Тахирбекович</dd></div>
@@ -158,14 +159,16 @@ footer small{display:block;margin-top:40px;font-size:15px;color:#ffdcdc}
 <script>
 const T={ru:{},kg:{sub:'Оштогу адвокат, адвокаттык стажы 13 жыл. Ишиңиздин түрүн тандаңыз.',how:'Баары кандай болот',
 s1:'WhatsAppтан жазасыз',s1p:'Эмне жана качан болгонун. Документтердин сүрөтүн кошсоңуз болот.',s2:'Адвокат менен жолугасыз',s2p:'Документтерди чогуу карап, андан ары эмне кылууну чечесиз.',
-s3:'Адвокат ишти жүргүзөт',s3p:'Шарттар жана төлөм иш башталганга чейин макулдашылат.',ab:'Сөзүңүз экөөңүздөрдүн ортоңуздарда калат',abp:'Адвокат сиз айткандын баарын сыр сактоого милдеттүү.',
+s3:'Адвокат ишти жүргүзөт',s3p:'Шарттар жана төлөм иш башталганга чейин макулдашылат.',ab:'Сөзүңүз сыр бойдон калат',abp:'Адвокат сиз айткандын баарын сыр сактоого милдеттүү.',
 f1:'Адвокат',f2:'Стаж',f2v:'Адвокат катары 13 жыл, жалпы 15 жыл',f3:'Кеңсе',f3v:'Ош, Алымбек Датка көчөсү, 320',e:'Эмне болгонун айтып бериңиз',ep:'Тизмеден өз кырдаалыңызды таппадыңызбы? Өз сөзүңүз менен жазыңыз.',
 eb:'Адвокатка жазуу',ec:'Чалуу: 0557 110 911',foot:'Бул сайттын үлгүсү. Кырдаалдардын тизмесин сизге ылайыктап оңдойбуз.'}};
 const B=[
 {ru:['Уголовное дело',['Вызвали на допрос','Задержали близкого человека','Возбудили дело','Я потерпевший'],'Подготовьте паспорт, повестку и бумаги от следователя, если они есть.'],
  kg:['Кылмыш иши',['Суракка чакырышты','Жакынымды кармашты','Иш козгошту','Мен жабырлануучумун'],'Паспортту, чакыруу кагазын жана тергөөчүдөн келген кагаздарды даярдаңыз, эгер болсо.']},
-{ru:['Гражданское дело',['Не возвращают долг','Спор о доме или земле','Развод и раздел имущества','Спор по договору'],'Подготовьте паспорт, договор или расписку и документы на имущество.'],
- kg:['Жарандык иш',['Карызды кайтарбай жатышат','Үй же жер боюнча талаш','Ажырашуу жана мүлк бөлүү','Келишим боюнча талаш'],'Паспортту, келишимди же тил катты жана мүлктүн документтерин даярдаңыз.']},
+{ru:['Гражданское дело',['Не возвращают долг','Спор о доме или земле','Спор по договору'],'Подготовьте паспорт, договор или расписку и документы на имущество.'],
+ kg:['Жарандык иш',['Карызды кайтарбай жатышат','Үй же жер боюнча талаш','Келишим боюнча талаш'],'Паспортту, келишимди же тил катты жана мүлктүн документтерин даярдаңыз.']},
+{ru:['Семейные вопросы',['Развод','Алименты','С кем останутся дети','Раздел имущества'],'Подготовьте паспорт, свидетельство о браке и свидетельства о рождении детей.'],
+ kg:['Үй-бүлөлүк маселе',['Ажырашуу','Алимент','Балдар ким менен калат','Мүлк бөлүү'],'Паспортту, нике күбөлүгүн жана балдардын туулгандыгы тууралуу күбөлүктөрүн даярдаңыз.']},
 {ru:['Административное',['Выписали штраф','Составили протокол','Спор с госорганом'],'Подготовьте паспорт и протокол или постановление. Проверьте дату на документе.'],
  kg:['Административдик',['Айып салышты','Протокол түзүштү','Мамлекеттик орган менен талаш'],'Паспортту жана протоколду же токтомду даярдаңыз. Документтеги күндү карап коюңуз.']}];
 const HINT={ru:'Нажмите на свою ситуацию. Откроется WhatsApp с готовым сообщением.',kg:'Өз кырдаалыңызды басыңыз. Даяр билдирүү менен WhatsApp ачылат.'};
@@ -177,7 +180,7 @@ const books=[...st.children];
 function setLang(l){all.forEach(e=>e.textContent=T[l][e.dataset.i]);document.documentElement.lang=l==='ru'?'ru':'ky';document.title=l==='ru'?'Нуртилек Сайдинов, адвокат в Оше':'Нуртилек Сайдинов, Оштогу адвокат';
 document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===l));
 books.forEach((el,i)=>{const [k,c,t]=B[i][l],q=s=>el.querySelector(s);q('.spine span').textContent=k;q('.soft').textContent=HINT[l];q('.take').textContent=t;
-const kind=i===2?(l==='ru'?'Административное дело':'Административдик иш'):k;
+const kind=i===3?(l==='ru'?'Административное дело':'Административдик иш'):k;
 q('ul').innerHTML=c.map(x=>`<li><a target="_blank" rel="noopener" href="${wa(msg(l,kind,x))}">${x}<svg aria-hidden="true"><use href="#wa"/></svg></a></li>`).join('')});
 document.querySelector('#own').href=wa(l==='ru'?'Здравствуйте, Нуртилек. Нужна консультация. ':'Саламатсызбы, Нуртилек. Консультация керек. ')}
 books.forEach(el=>el.firstChild.onclick=()=>{const on=!el.classList.contains('open');books.forEach(b=>{const o=b===el&&on;b.classList.toggle('open',o);b.firstChild.setAttribute('aria-expanded',o)})});
