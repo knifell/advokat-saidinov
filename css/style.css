@@ -1,0 +1,188 @@
+/* Прежний стиль сайта: серая стена и бордовые кодексы с фото кабинета */
+:root{
+  --wall:#e4e3e3; --panel:#fff; --ink:#19171a; --soft:#57535a; --line:#dcd9da;
+  --red:#a81826; --red-dark:#8b1420; --tint:#f6ebec;
+  --r:20px; --r-in:12px; --gap:14px; --pad:20px; --bk:26px;
+  --narrow:"Fira Sans Extra Condensed","Arial Narrow",sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-padding:12px 0 88px}
+body{font:400 17px/1.5 "Fira Sans",system-ui,sans-serif;color:var(--ink);background:var(--wall);-webkit-font-smoothing:antialiased;padding-bottom:var(--gap)}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+h1,h2,.book h3{font-family:var(--narrow);font-weight:800;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:min(19.500vw,104px);line-height:1.08}
+h2{font-size:clamp(42px,12vw,68px);line-height:1}
+h3{font-size:21px;font-weight:600;line-height:1.25}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.sprite{position:absolute}
+
+.wrap{width:100%;max-width:1240px;margin-inline:auto;padding-inline:12px}
+main{display:grid;gap:var(--gap)}
+main>*{min-width:0}
+.panel{background:var(--panel);border-radius:var(--r)}
+
+/* Шапка */
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-block:6px}
+.phone{display:flex;align-items:center;min-height:44px;padding-inline:8px;font-weight:600;white-space:nowrap;text-decoration-thickness:1px;text-underline-offset:5px;font-variant-numeric:tabular-nums}
+.lang{display:flex}
+.lang button{min-height:44px;padding-inline:8px;color:var(--soft)}
+.lang [aria-pressed=true]{color:var(--ink);font-weight:600}
+
+/* Кнопки */
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:8px 22px;border-radius:var(--r-in);font-weight:600;font-size:18px;line-height:1.2;text-decoration:none;transition:background-color .18s,scale .12s}
+.btn svg{width:24px;height:24px;flex:none;fill:currentColor}
+.btn:active{scale:.98}
+.main{background:var(--red);color:#fff}
+.quiet{background:var(--tint);color:var(--red-dark)}
+.light{background:#fff;color:var(--red-dark)}
+.line{color:#fff;box-shadow:inset 0 0 0 1.500px rgba(255,255,255,.6);font-variant-numeric:tabular-nums}
+.acts{display:grid;gap:10px}
+
+/* Первый экран */
+.hero{overflow:hidden;display:grid}
+.hero-text{padding:20px var(--pad) 22px}
+.role{font-size:20px;line-height:1.3;font-weight:500;margin-top:12px}
+.areas{color:var(--soft);line-height:1.4;margin-top:6px}
+.hero .acts{margin-top:18px}
+.hero-img{width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;object-position:50% 100%}
+
+/* Дела: каждое как кодекс, корешок сверху и открытая страница под ним */
+.head{padding:30px 8px 18px}
+.head p{color:var(--soft);margin-top:12px;max-width:36em}
+.cases{display:grid;gap:var(--gap)}
+.book{display:flex;flex-direction:column}
+.book:nth-child(1){--c:#c4202c;--d:#a31824}
+.book:nth-child(2){--c:#971623;--d:#7b101b}
+.book:nth-child(3){--c:#b01b28;--d:#8f141f}
+.book:nth-child(4){--c:#8c1420;--d:#720e18}
+.book h3{position:relative;color:#fff;font-size:clamp(24px,7.800vw,40px);line-height:1;padding:18px var(--bk) 17px;border-radius:5px 3px 3px 5px;
+  background:var(--red);
+  background:linear-gradient(180deg,rgba(255,255,255,.2),rgba(255,255,255,0) 13%,rgba(0,0,0,0) 74%,rgba(0,0,0,.3)),linear-gradient(90deg,var(--d) 0 14px,rgba(0,0,0,.34) 14px 16px,var(--c) 16px calc(100% - 16px),rgba(0,0,0,.34) calc(100% - 16px) calc(100% - 14px),var(--d) calc(100% - 14px));
+  box-shadow:0 9px 11px -6px rgba(25,10,12,.6)}
+.page{flex:1;display:flex;flex-direction:column;margin-inline:8px;padding:10px calc(var(--bk) - 8px) 22px;background:var(--panel);border-radius:0 0 var(--r-in) var(--r-in)}
+.page ul{margin-bottom:16px}
+.page li{border-bottom:1px solid var(--line)}
+.page li a{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:56px;padding:8px 0;font-weight:500;font-size:18px;line-height:1.3;text-decoration:none;transition:color .18s}
+.page li svg{width:24px;height:24px;flex:none;fill:#1b8f4c}
+.take{color:var(--soft);font-size:16px}
+
+.fold,.fold>div{display:contents}
+/* Телефон: книги сложены стопкой, нажатие раскрывает */
+@media (max-width:699.980px){
+  .stack{gap:4px}
+  .stack .book:nth-child(1){padding:0 12px 0 3px}
+  .stack .book:nth-child(2){padding:0 2px 0 11px}
+  .stack .book:nth-child(3){padding:0 8px 0 0}
+  .stack .book:nth-child(4){padding:0 3px 0 6px}
+  .stack h3{padding:0;font-size:clamp(22px,6.900vw,40px)}
+  .stack .spine{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:72px;padding:4px var(--bk) 2px;font:inherit;letter-spacing:inherit;text-align:left}
+  .stack .spine:focus-visible{outline-color:#fff;outline-offset:-7px}
+  .spine i{flex:none;position:relative;width:20px;height:20px}
+  .spine i::before,.spine i::after{content:"";position:absolute;left:0;top:9px;width:20px;height:2px;background:#fff;transition:transform .3s}
+  .spine i::after{transform:rotate(90deg)}
+  .spine[aria-expanded=true] i::after{transform:none}
+  .stack .fold{display:grid;grid-template-rows:0fr;transition:grid-template-rows .36s cubic-bezier(.2,.8,.3,1)}
+  .stack .fold>div{display:block;overflow:hidden;visibility:hidden;transition:visibility .36s}
+  .stack .open .fold{grid-template-rows:1fr}
+  .stack .open .fold>div{visibility:visible}
+  .stack .open{margin-bottom:12px}
+}
+@media (prefers-reduced-motion:no-preference){
+  .lay .book{animation:lay .5s cubic-bezier(.3,1.250,.5,1) both}
+  .lay .book:nth-child(3){animation-delay:.12s}.lay .book:nth-child(2){animation-delay:.24s}.lay .book:nth-child(1){animation-delay:.36s}
+  @keyframes lay{from{opacity:0;transform:translateY(-46px)}40%{opacity:1}}
+}
+
+/* Шаги */
+.how{padding:30px var(--pad) 32px}
+.how ol{margin-top:26px}
+.how li{position:relative;padding:0 0 24px 28px}
+.how li::before{content:"";position:absolute;left:0;top:6px;width:14px;height:14px;border-radius:50%;background:var(--red)}
+.how li:not(:last-child)::after{content:"";position:absolute;left:6px;top:20px;bottom:-6px;width:2px;background:var(--red)}
+.how li:last-child{padding-bottom:0}
+.how li p{color:var(--soft);margin-top:4px}
+
+/* Об адвокате */
+.who{overflow:hidden;display:grid}
+.who img{width:100%;height:auto;aspect-ratio:8/7;object-fit:cover;object-position:50% 26%}
+.who-text{padding:28px var(--pad) 16px}
+.lead{font-size:18px;margin-top:14px;max-width:32em}
+dl{margin-top:20px}
+dl div{padding:13px 0;border-top:1px solid var(--line)}
+dt{color:var(--soft);font-size:16px}
+dd{font-weight:600;font-size:18px;line-height:1.35}
+dd a{display:inline-flex;align-items:center;min-height:44px;color:var(--red);text-underline-offset:4px;text-decoration-thickness:1px}
+
+/* Последний блок */
+.last{background:var(--red);color:#fff;border-radius:var(--r);padding:32px var(--pad) 24px;display:grid;gap:24px}
+.last p{margin-top:12px;font-size:18px;line-height:1.4;max-width:28em}
+.last :focus-visible{outline-color:#fff}
+
+/* Кнопка под рукой на телефоне */
+.bar{position:fixed;inset:auto 0 0;z-index:5;display:grid;grid-template-columns:1fr 60px;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--panel);box-shadow:0 -1px 0 rgba(25,23,26,.08),0 -8px 24px rgba(25,23,26,.1);translate:0 110%;visibility:hidden;transition:translate .25s ease-out,visibility .25s}
+.bar .btn{min-height:52px;padding-inline:12px}
+.bar.on{translate:0 0;visibility:visible}
+
+@media (hover:hover){
+  .main:hover{background:var(--red-dark)}
+  .quiet:hover{background:#efdcde}
+  .light:hover{background:var(--tint)}
+  .line:hover{background:rgba(255,255,255,.12)}
+  .page li a:hover{color:var(--red)}
+}
+
+@media (max-width:350px){.btn{padding-inline:10px;font-size:17px}.top{gap:0;font-size:16px}.phone,.lang button{padding-inline:5px}}
+/* невысокий телефон: лицо должно попасть на первый экран */
+@media (max-width:479px) and (max-height:700px){
+  .areas{display:none}
+  .hero-text{padding-block:14px 16px}
+  .hero .acts{margin-top:14px}
+}
+@media (min-width:480px){
+  .hero .acts,.last .acts{grid-template-columns:auto auto;justify-content:start}
+  .hero-img,.who img{aspect-ratio:4/3}
+}
+@media (min-width:700px){
+  :root{--gap:18px;--pad:30px;--bk:30px;--r:24px}
+  .wrap{padding-inline:22px}
+  h1{font-size:min(12.400vw,150px)}
+  h2{font-size:clamp(50px,5.600vw,68px)}
+  .cases{grid-template-columns:1fr 1fr}
+  .book h3{font-size:clamp(26px,3.800vw,42px)}
+  .hero{grid-template-columns:1.150fr 1fr}
+  .hero-text{align-self:center;padding-block:34px}
+  .hero .acts{grid-template-columns:1fr;justify-content:stretch;max-width:320px}
+  .hero-img{height:100%;min-height:500px;aspect-ratio:auto;object-position:50% 100%}
+  .who{grid-template-columns:1fr 1.150fr}
+  .who img{height:100%;aspect-ratio:auto;object-position:50% 30%}
+  .who-text{align-self:center;padding-block:36px 22px}
+}
+@media (min-width:1000px){
+  :root{--gap:22px;--pad:46px;--bk:46px;--r:28px}
+  body{font-size:18px}
+  .top{padding-block:12px}
+  .role{font-size:25px;margin-top:22px}
+  .areas{font-size:20px;max-width:24em}
+  .hero .acts{display:flex;max-width:none;margin-top:32px}
+  .hero{grid-template-rows:minmax(max(540px,min(calc(100vh - 100px),700px)),auto)}
+  .hero-img{height:0;min-height:100%}
+  .head{padding:70px 8px 30px}
+  .page{padding-block:14px 30px}
+  .how{padding-block:48px 52px}
+  .how ol{display:grid;grid-template-columns:repeat(3,1fr);margin-top:36px}
+  .how li,.how li:last-child{padding:34px 34px 0 0}
+  .how li::before{top:0}
+  .how li:not(:last-child)::after{left:14px;right:0;top:6px;bottom:auto;width:auto;height:2px}
+  .who img{height:640px}
+  .last{grid-template-columns:1fr auto;align-items:center;padding-block:56px}
+}
+@media (min-width:1100px){
+  dl div{display:grid;grid-template-columns:110px 1fr;align-items:baseline}
+}
+@media (min-width:700px) and (min-height:501px){.bar{display:none}html{scroll-padding-bottom:0}}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
